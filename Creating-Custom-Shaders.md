@@ -4,11 +4,11 @@ Celeste effects use shaders written in HLSL (this is quite different than GLSL).
 
 Some Resources:
 
-[HLSL Resource] (https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl)
+[HLSL Resource](https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl)
 
 [Shader that swaps color components around](https://github.com/lordseanington/ShaderHelper/blob/main/TestEffect.fx)
 
-[Shader that shifts colors over time] (https://github.com/lordseanington/ShaderHelper/blob/main/TestEffect2.fx)
+[Shader that shifts colors over time](https://github.com/lordseanington/ShaderHelper/blob/main/TestEffect2.fx)
 
 [Grayscale Shader](https://github.com/lordseanington/ShaderHelper/blob/main/GrayscaleEffect.fx)
 
